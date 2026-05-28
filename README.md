@@ -1,5 +1,6 @@
 # EMSY - Employee Management System
-
+# check project 
+( https://employee-management-dashboardd.netlify.app/ )
 A modern admin-style Employee Management System built with React, Vite, and Tailwind CSS.
 
 ## Features
